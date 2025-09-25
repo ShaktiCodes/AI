@@ -74,8 +74,8 @@ Deploying both frontend & backend in production
 
 🚀 Getting Started
 1️⃣ Clone the Repository
-git clone https://github.com/yourusername/ai-mental-health-platform.git
-cd ai-mental-health-platform
+https://github.com/ShaktiCodes/AI.git
+cd AI
 
 2️⃣ Install Dependencies
 npm install
